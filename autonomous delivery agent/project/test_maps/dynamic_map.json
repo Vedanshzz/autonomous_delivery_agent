@@ -1,0 +1,33 @@
+{
+  "width": 12,
+  "height": 12,
+  "start": [0, 0],
+  "goal": [11, 11],
+  "grid": [
+    {"x": 3, "y": 3, "obstacle": true},
+    {"x": 3, "y": 4, "obstacle": true},
+    {"x": 4, "y": 3, "obstacle": true},
+    {"x": 8, "y": 8, "obstacle": true},
+    {"x": 8, "y": 9, "obstacle": true},
+    {"x": 9, "y": 8, "obstacle": true},
+    {"x": 2, "y": 7, "cost": 3},
+    {"x": 3, "y": 7, "cost": 3},
+    {"x": 4, "y": 7, "cost": 3},
+    {"x": 7, "y": 4, "cost": 2},
+    {"x": 7, "y": 5, "cost": 2},
+    {"x": 8, "y": 4, "cost": 2},
+    {"x": 8, "y": 5, "cost": 2}
+  ],
+  "moving_obstacles": [
+    {
+      "id": "vehicle1",
+      "positions": [[5, 2], [6, 2], [7, 2], [6, 2], [5, 2]],
+      "schedule": [2, 4, 6, 8, 10]
+    },
+    {
+      "id": "vehicle2", 
+      "positions": [[2, 9], [2, 10], [3, 10], [4, 10], [4, 9]],
+      "schedule": [3, 5, 7, 9, 11]
+    }
+  ]
+}
